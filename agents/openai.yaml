@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rigorous Academic Work"
+  short_description: "Research-grade academic design, analysis, and writing"
+  default_prompt: "Use $rigorous-academic-work to design, analyse, verify, and present this academic task rigorously."
+
+policy:
+  allow_implicit_invocation: true
