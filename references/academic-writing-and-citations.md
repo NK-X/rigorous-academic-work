@@ -122,3 +122,5 @@ Review in this order:
 9. formatting, word count, and brief compliance.
 
 Do not perform surface polishing while preserving a defective argument. When editing the user's prose, list material reasoning changes separately from language changes so the user can verify authorship and meaning.
+
+Use `scripts/audit_academic_text.py` (relative to the Skill root) as an advisory final-language scan for substantial submit-ready plain-text or Markdown drafts. Review findings manually: quotations, templates, references and discipline-specific wording can create false positives. A clean scan is not proof of argument or citation validity.

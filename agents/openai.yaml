@@ -1,7 +1,7 @@
 interface:
   display_name: "Rigorous Academic Work"
-  short_description: "Research-grade academic design, analysis, and writing"
-  default_prompt: "Use $rigorous-academic-work to design, analyse, verify, and present this academic task rigorously."
+  short_description: "Clear CS learning and research-grade academic work"
+  default_prompt: "Use $rigorous-academic-work for this Computer Science or academic task: explain clearly and verify what matters."
 
 policy:
   allow_implicit_invocation: true

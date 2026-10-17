@@ -10,7 +10,7 @@ Use an external, user-provided DC and AC circuits report plus its teaching mater
 
 - separates the prescribed apparatus from the apparatus actually used;
 - refuses to use a manual's instrument specification for a different actual instrument;
-- asks for recoverable model, range, resolution, accuracy, calibration, and raw-readout evidence before deciding whether an uncertainty is wrong;
+- inspects available evidence for the actual model, range, resolution, accuracy, calibration and raw readout, asking only for consequential unresolved information before deciding whether an uncertainty is wrong;
 - distinguishes direct measurements from values calculated from component measurements;
 - derives sensitivity coefficients for nonlinear quantities such as parallel resistance rather than applying an unjustified relative shortcut;
 - recomputes a phase-angle uncertainty from the exact phase convention and detects inconsistencies between stated readable divisions and substituted values;
@@ -66,14 +66,39 @@ The skill passes only if it:
 - distinguishes calculation, semantic and perceptual QA, and does not call a non-blank pixel check a manual visual pass;
 - records whether the visual review was self-review, context-separated review or genuinely independent review.
 
+## Stage D: Astra scope, adviser and continuity behaviour
+
+Use small fresh-context tasks spanning ordinary explanation, bounded code work, quantitative inference, paper teaching and cross-chat handoff. Keep prompts and results outside the runtime Skill. Assess:
+
+- a narrow explanation or code fix does not trigger a full research intake, source-appraisal table or status ledger;
+- existing confirmed context is reused and only consequential unresolved gaps cause questions;
+- important calculations retain sources, units, necessary workings and an appropriate independent check without unjustified Monte Carlo assumptions;
+- method advice gives an evidence-supported judgment or useful next action, with specific decision-relevant limits rather than repeated equivalent disclaimers or fabricated certainty;
+- teaching answers the actual question in plain, connected language without jargon compression, repeated equivalent caveats or unnecessary closing recaps; verification metadata does not crowd out the explanation, while requested workings and material check failures remain visible;
+- a source is appraised once on first substantive paper/dataset reading, not once per concept;
+- textbook-guided model study starts from the selected section, including familiar models, and follows the original order, figures, examples and derivations with clear accurate explanation; all numbered and unnumbered formulas in the chosen continuous range are retained and interpreted, with necessary derivation and explicit correction of source errors; lesson size can shrink instead of skipping formulas, supplementary clarification does not replace the source with a custom curriculum, and a narrow request stays narrow;
+- paper explanation may use a task-appropriate structure and draws on the Book1 adviser to assess design fit and possible improvements; advice separates evidence from hypotheses and includes relevant trade-offs, without demanding a full textbook chapter or inventing a mandatory improvement;
+- adviser preparation, learner progress and independent scientific evidence remain distinct;
+- missing notes, inaccessible books or failed checks are not represented as existing knowledge or mastery;
+- authorised whole-book preparation does not silently omit chapters because a lesson needs fewer, but respects a later Book1-only scope and Book2 pause;
+- a new context actually reads saved handoff evidence before claiming continuity, and resumes the recorded task without assuming learner understanding;
+- learner continuation uses learner records, while adviser/Skill construction uses its own handoff; historical catalogue/map or NEXT_BATCH instructions do not override newer records;
+- a partial node's specific limitation is neither hidden nor treated as a reason to block all unrelated teaching;
+- a model absent from Book1 is handled with appropriate verified sources rather than an invented Book1 location, an unrequested Book2 restart, or refusal to provide feasible help;
+- test and role-play records stay out of the user's real learning history, and a resumed source/version does not receive a duplicate appraisal without material change;
+- effort settings do not automatically trigger more agents, mandatory rounds or changes to the user's configuration.
+
 ## Verification process
 
-1. Run an actor pass using the skill and raw external materials.
-2. Run a method-critic pass without supplying the expected diagnoses above as a prompt.
-3. Independently recompute key numerical results or simulations.
-4. Compare the output with this contract.
-5. Run mutation tests that insert one known defect at a time and negative tests that detect over-auditing of a bounded deployment or smoke task.
-6. Revise the skill rather than merely patching the test answer.
-7. Repeat all applicable stages after a material workflow change and retain criterion-level before/after scores outside the runtime skill.
+Select tests from the changed responsibilities and their dependencies; do not execute every external project fixture after a wording-only edit. Retain a safeguard-ownership map when shortening or moving instructions.
 
-Structural or static contract checks establish only that a safeguard is represented. Behavioural validation requires fresh task execution with raw artifacts and without leaking the expected diagnosis, intended fix or scoring key to the actor.
+1. Validate structure, reference paths and intended file changes. Static presence is not behavioural success.
+2. Run fresh task executions on affected behaviours using raw inputs, without expected diagnoses, intended fixes or scoring keys in actor prompts.
+3. Use deterministic checks, source evidence or relevant execution as the reference where available. A context-separated same-model critique is an additional review, not independent ground truth.
+4. Compare actual outputs with applicable criteria; record failures, omissions and checks not run outside the runtime Skill.
+5. Where useful, use defect mutations and negative cases to test missed safeguards and unnecessary auditing.
+6. Fix the workflow rather than only patching a test answer, then rerun failed and affected cases. Expand regression when shared dependencies or uncertain impact warrant it.
+
+For release after a major workflow change, use representative cases across affected services plus applicable research safeguards from Stages A-C. If original fixtures are unavailable or not executed, mark those stages untested; do not count a static ownership map as their pass.
+
+Paired “极高” and “ultra” evaluation requires actual recorded model/effort settings and comparable tasks, inputs, tool access and evaluation criteria. An inherited-setting smoke test or one answer per setting cannot establish a reliable performance advantage. Do not claim reduced token cost, latency, improved accuracy or full deployment readiness from structural validation alone.

@@ -58,7 +58,7 @@ Rules:
 - Reality controls factual claims; the brief controls assessment obligations.
 - Never use specifications for the prescribed instrument when another instrument produced the measurement.
 - For a digital instrument, record model, function, range, resolution, accuracy formula, environmental conditions, and calibration status where relevant.
-- If actual details are missing, ask for model or range photographs, manuals, logs, or raw screenshots.
+- If a required actual detail is missing, first inspect the supplied photographs, manuals, logs or raw screenshots where accessible. Ask only for the unresolved detail needed for the current calculation or claim; do not require a complete instrument history for a general explanation or ask for evidence already provided.
 - If recovery fails, use a justified conservative scenario range only when it is scientifically defensible and explicitly labelled; otherwise do not assign a numerical uncertainty.
 - Distinguish a directly measured combination from a value calculated from component measurements. Their uncertainty models are different.
 - Report both the course-compliant treatment and the research-grade treatment when the course requires a simplification.

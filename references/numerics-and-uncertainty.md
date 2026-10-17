@@ -26,6 +26,8 @@ For every material calculation, provide:
 9. the rounded reported value with unit;
 10. an independent check.
 
+Present the audit trail to support understanding, not as ten compulsory headings. In teaching, foreground the formula, substitutions, dimensions or units, necessary intermediate results, and what the result means. Keep full workings visible when requested. Display enough digits to follow the calculation and label approximations; compute with unrounded values. Report the outcome of checks briefly, placing precision settings, tolerance logs and duplicate calculations in an appendix or linked record when useful. Show those details when explicitly requested or when they explain a material discrepancy. Failed or missing required checks and uncertainty that changes the conclusion must remain visible; never claim a check that was not performed.
+
 Mark exact constants separately from measured or estimated quantities. Convert units before substitution and verify dimensional consistency.
 
 ## 2. Significant figures and rounding
@@ -121,7 +123,7 @@ Examples:
 
 Use covariance from shared calibration, shared denominators, repeated variables, paired data, common preprocessing, or common random numbers. If correlation is unknown but plausible, perform sensitivity analysis over a defensible range.
 
-Use Monte Carlo propagation under JCGM 101 when the model is materially nonlinear, bounded, discontinuous, asymmetric, or non-Gaussian, or when relative uncertainty is large. Compare Monte Carlo and first-order results where feasible. `scripts/propagate_uncertainty.py` supports an independent local check for compatible models.
+Use Monte Carlo propagation under JCGM 101 when a distributional result or nonlinear behaviour relevant to the task cannot be adequately resolved by a justified analytic method. Material nonlinearity, bounds, discontinuities, asymmetry, non-Gaussian inputs or large relative uncertainty can motivate it; they do not automatically require simulation when an adequate exact solution exists. When using Monte Carlo, compare with first-order results where that comparison is informative. `scripts/propagate_uncertainty.py` supports compatible models and performs Monte Carlo sampling as well as linear propagation; do not invoke it solely to repeat an exact linear calculation. Never supply an unsupported input distribution just to satisfy a tool.
 
 ## 6. Reporting uncertainty
 
@@ -168,6 +170,8 @@ For computational work, examine:
 Separate epistemic model uncertainty from aleatory or sampling variability when the distinction matters. Do not imply that more decimal places reduce model uncertainty.
 
 ## 8. Independent verification
+
+Select complementary checks that address plausible errors, not extra computations merely to increase the number of passes. For exact linear propagation, an independent deterministic expression plus units or meaningful boundary checks normally suffices; add simulation only for a distinct unresolved distributional question, a suspected implementation defect it can test, or an explicit simulation request.
 
 For important results, perform at least two applicable checks:
 

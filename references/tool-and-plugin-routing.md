@@ -28,10 +28,10 @@ Read this file only when a task may benefit from a specialist plugin, connector,
 
 ## Coordination workflow
 
-1. Frame the academic question, deliverable, controlling requirements, evidence, and verification criteria before selecting a capability.
+1. Identify the requested operation and its relevant constraints and checks before selecting a capability. Do not collect a full research brief for a routine lookup or small code task.
 2. Select a specialist workflow only for a concrete operation it performs better or more reliably.
 3. Give the specialist the smallest sufficient scope and the original artefacts needed for the operation.
-4. Return the output to the academic actor-critic loop. Independently check material calculations, mappings, citations, and visual or file-level release gates.
+4. Integrate the output and its inspectable verification evidence into the task's relevant checks. Independently check material calculations, mappings, citations, and visual or file-level release gates as needed; reuse applicable completed checks under `claim-evidence-and-workflow-status.md`, rather than restarting a full actor-critic loop after every specialist result. A plugin success message alone does not establish correctness.
 5. Report which capability was used, what it established, what it could not establish, and any unresolved limitation when this matters to the conclusion or reproducibility.
 
 ## Invocation and continuity
@@ -39,4 +39,4 @@ Read this file only when a task may benefit from a specialist plugin, connector,
 - Do not ask the user to repeat a Skill or plugin name on every message in one continuous task.
 - Re-evaluate routing when the task changes stage, source, repository, deliverable type, risk level, or requested operation.
 - Treat each scan, external write, publication, or new data-source access as a bounded operation. A prior invocation does not authorise a new operation.
-- In a new task, use implicit matching when the request is clear; for important or high-risk work, an explicit Skill invocation may be used to guarantee the intended workflow.
+- In a new task, use implicit matching when the request is clear; an explicit Skill invocation requests the intended workflow but does not guarantee discovery, access or correct execution. Confirm availability and read the relevant instructions; disclose a material access failure instead of claiming the workflow ran.
