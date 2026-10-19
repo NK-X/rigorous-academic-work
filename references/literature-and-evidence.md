@@ -5,10 +5,13 @@
 1. Frame the search
 2. Retrieve and verify
    - One preliminary seven-field appraisal per new paper or dataset
+   - Venue metrics, team evidence and practical fit
 3. Extract an evidence record
+   - Discipline-specific reproduction resources
 4. Appraise quality and relevance
 5. Synthesise critically
 6. Report access limitations
+   - Portable team reading packages
 7. Cambridge-Leeds calibration set
 8. Paper explanation and textbook-guided foundations
 
@@ -45,25 +48,34 @@ Do not use citation count as proof of quality. Consider field size, publication 
 
 ### Preliminary appraisal on first substantive reading of a paper or dataset
 
-Follow the user's supplied Leeds-course worksheet dimensions once when beginning substantive reading of a new paper or dataset. Briefly inspect its identity, abstract or documentation, purpose and the accessible task-relevant evidence and limitations. For a dataset, use the original dataset record, version and documentation rather than inventing a paper-style peer-review status. State the access level and material actually inspected; label metadata-only assessments accordingly.
+Use the user's adapted seven-field appraisal once when beginning substantive reading of a new paper or dataset. The default field is **Objective** (what the research does and why), not **Objectivity** (critical appraisal of framing and interests). Keep objectivity checks under Evidence. If a task explicitly requires the original Leeds worksheet's Objectivity field, retain that field and assess it as such; do not silently substitute Objective. Briefly inspect identity, abstract or documentation, purpose and accessible task-relevant evidence and limitations. For a dataset, use its original record, version and documentation rather than inventing paper-style peer review or journal metrics. State the access level and material actually inspected; label metadata-only assessments accordingly.
 
-Show one compact table covering all seven fields. A two-column field/assessment layout is usually easier to read than seven wide columns. Include inspectable links or source locations for material assessments; use "not established from the inspected material" instead of inventing a reassuring rating.
+Show one compact table covering all seven fields. A two-column layout headed `维度` and `评估` is usually easier to read than seven wide columns. Use Chinese-only user-facing field labels as below, without English labels in parentheses, unless the user or a required submission template specifies otherwise. This label preference does not require translating original paper titles or bibliographic entries. Include inspectable links or source locations for material assessments; use "not established from the inspected material" instead of inventing a reassuring rating.
 
-| Field | What to establish in the preliminary pass |
+In assessment cells, prefer short bullet points to paragraph blocks, each expressing one judgment or evidence item in clear language. Two to four points may suffice, but use only the number the content needs, including one; there is no quota. Keep numbers next to their units, test conditions, metric dates and sources. Use actual lists in HTML cells and line-separated points when a Markdown table cannot render lists reliably. Move lengthy reasoning or resource inventories below the table or into a linked detail record. Reserve paragraphs for the opening judgment, connected mechanism explanations and synthesis; do not repeat the table in prose or shorten it into unexplained noun labels.
+
+| 中文栏名 | What to establish in the preliminary pass |
 |---|---|
-| Original source / Full source reference | Verified title, authors, year, venue or host, version, and original DOI/URL; distinguish publisher record from the accessible manuscript. If no original link can be verified, say so. |
-| Genre | Research paper, review, tutorial, opinion, documentation or other form; publication and peer-review status where verified. Match the evaluation to the genre. |
-| Authority | Author expertise and relevant work, and the source's accountable publisher or institution, as verified. Reputation is context, not proof of correctness. |
-| Objectivity | Purpose and intended audience; distinguish observations, interpretations and advocacy. Note visible funding, commercial interests or selective framing, without treating an undisclosed conflict as absent or a disclosed interest as proof of bias. |
-| Timeliness | Publication/update/version date and whether the specific mechanism or finding remains useful. Old foundational work is not automatically obsolete, and a recent date does not establish reliability. |
-| Evidence | What supports the claims: proof, data, experiment, comparison, references or opinion; visible strengths and limitations. Code/data access can aid verification but is not proof of validity. A skim cannot establish soundness or reproducibility. |
-| Relevance | The user's question this can help answer, useful sections, necessary prerequisites and limits of transfer. Distinguish usefulness for learning from suitability as evidence for a research claim. |
+| 原文来源 | Verified title, authors, year, venue or host, version, and original DOI/URL; distinguish publisher record from the accessible manuscript. If no original link can be verified, say so. |
+| 文献类型 | Text type and verified publication/peer-review status; also institutional composition: university, cross-university, research institute, industry-only or university-industry collaboration. Use affiliations at the time of the work and reported contributions; mark uncertain roles. Funding or equipment purchase alone does not establish industry research collaboration. |
+| 学术背景与影响力 | Venue; applicable journal impact factor with metric year and source; paper citations with database and query date; evidence of the team's relevant expertise and sustained work. Apply the safeguards below, not a reputation score. |
+| 研究目的与工作 | What was done, why it was done, the problem addressed and the core method or contribution. Describe purpose and work separately from whether the results support the authors' claim. |
+| 时效性 | Publication/update/version date and whether the specific mechanism or finding remains useful. Old foundational work is not automatically obsolete, and a recent date does not establish reliability. |
+| 证据与局限 | Supporting proof, data, experiments, comparisons or references; strengths, limits and applicable reproduction resources. Distinguish observations, interpretation and advocacy; consider funding, commercial interests and selective framing. Undisclosed conflicts are not established absent, and disclosed interests do not prove bias. A skim or available code/SI does not establish validity or reproducibility. |
+| 与当前任务的相关性 | What helps the user's question and where to read it; prerequisites and transfer limits. For research choices, assess maturity, materials/equipment/data access, benchmarks and evaluation standards, and time/budget/skill fit to confirmed resources. Learning value is not proof of research suitability or practical feasibility. |
 
 Finish with a brief decision: deep-read, read selected sections, use as background, deprioritise, or insufficient information. Explain the decisive reason, what can be learnt and what remains unverified. Do not manufacture an aggregate score or dismiss a source as "junk" based only on prestige, age, genre or abstract quality. Negative results, tutorials and imperfect studies may still have clear learning or critical-analysis value.
 
 When the article is useful and accessible, continue to relevant full-text reading and the first coherent teaching unit in the same task, without requiring renewed permission. If not, explain the concrete limitation and recommend a better reading route within the request. An explicit request to understand a weak paper still warrants a bounded explanation with caveats. Do not reconstruct an inaccessible paper's details from the abstract; separate general background from paper-specific claims.
 
 This table is a provisional reading decision, not an endorsement. Reuse an existing appraisal for the same source/version across its subtopics and later explanations; do not repeat it for individual concepts or on every continuation. Report only consequential changes when deeper reading, a new version or a different use changes the assessment. Do not invent a prior appraisal, or impose the table on routine concept teaching, course slides, small code questions, textbook background lookups or every supporting citation. Preserve a source's appraisal in an existing reading record when useful for continuity; a separate document per question is not required.
+
+### Venue metrics, team evidence and practical fit
+
+- **Metric provenance:** identify the journal or conference. For an applicable journal, report the latest verifiable Journal Impact Factor (JIF), its metric year and an authoritative source, preferably Journal Citation Reports or the publisher's attributed metric. Do not substitute CiteScore or a journal's current number for its historical value without labelling the difference. Report paper citation counts with the database and query date; do not combine counts from different databases. If a value is inaccessible or not verified, say so rather than writing zero. Conferences and datasets do not acquire a JIF from an associated journal. A missing optional metric need not stop useful reading.
+- **Team assessment:** inspect relevant official group/author pages and a small set of related outputs where available. Describe sustained work, mechanistic or methodological development and validation quality with concrete examples and source locations. Affiliation and corresponding authorship alone do not establish who performed each contribution. Distinguish a limited incremental study from evidence about the team's broader programme; do not call a team superficial or a paper mere parameter tuning without substantiation. Prestige, JIF and citations are context, not substitutes for assessing the work itself.
+- **Practical assessment:** for research selection or reproduction, distinguish established mechanism, laboratory prototype and demonstrated application where evidence allows. Identify accessible materials, equipment or datasets, suitable baselines, evaluation metrics and recognised test standards, including conditions needed for comparison. Summarise decisive time, budget and skill requirements against confirmed resources. Do not invent prices, assume that laboratory access includes a particular instrument, or equate a short prototype with full field validation.
+- **Proportionate depth:** retain the seven fields, but size the supporting work to the decision. A reading screen can mark unverified facts and continue; a reproduction decision needs closer inspection of decisive resources. Reuse confirmed team/project context instead of asking for it per paper. When resources are unknown, give a conditional judgment and the few gaps that could change it, not a full procurement questionnaire or an invented affordability verdict.
 
 ## 3. Extract an evidence record
 
@@ -86,6 +98,14 @@ For deep research, formal evidence synthesis, citation or reproduction decisions
 | Appraisal | Relevance, credibility, reproducibility, and transferability |
 
 Use short paraphrases. Preserve direct quotations only when wording itself matters and keep them within copyright limits.
+
+### Discipline-specific reproduction resources
+
+In the preliminary Evidence assessment, report the availability and inspection status of relevant resources. For a reproduction or project-selection decision, inspect the decisive details below and use a compact companion list/table if needed; do not duplicate it in every cell. Link each resource and locate its useful methods, tables or repository files.
+
+- **Computer Science:** author code, original dataset/version and permitted access, preprocessing/splits, dependencies/configuration and licences; models/checkpoints when required for the claimed reproduction. Distinguish author artefacts from third-party reimplementations. A repository link alone does not establish executable code or complete data.
+- **Materials/chemistry:** original and supplementary methods or SOP; material identity, grade/purity and batch where relevant; composition and its mass/molar/volume basis; preparation/processing parameters; sample geometry; raw spectra, thermal/other measurements and test conditions; independent specimens/batches versus repeated readings; repository/access and permitted reuse. Select details by the claimed property and method, not as a universal all-instruments checklist.
+- **Availability is not completeness:** distinguish accessible and inspected, linked but uninspected, restricted/request-only, and not located within the search scope. Supporting information (SI) may contain recipes or extra plots without the underlying raw measurements; state what is present and what is missing. Never claim unavailable data do not exist or infer a proprietary recipe from a performance claim.
 
 ## 4. Appraise quality and relevance
 
@@ -130,6 +150,14 @@ If the full text is unavailable:
 - reduce confidence and avoid using the source as sole support for an important claim.
 
 If a public PDF is an author manuscript, do not assume that pagination, copy-editing, or figures exactly match a printed edition. Anchor the accessible version and identify it.
+
+### Portable team reading packages
+
+When the deliverable is meant for teammates, make HTML or other reading packages usable away from the author's computer:
+
+- Provide verified original/DOI, lawful open manuscript, SI, code and data links as applicable, with versions, access status and short reading/download instructions. Distinguish open direct downloads, repository/publisher landing pages, institutional/subscription access and request-only resources; do not present a login page as an open PDF.
+- Do not depend on the author's absolute local paths or browser session. Bundle redistributable assets with relative links, or use suitable stable public URLs. Explain what needs internet access or an institutional account. Do not include credentials, session tokens or redistribute restricted PDFs without permission.
+- Verify required local assets resolve after copying the package to a different directory; check cited web destinations to the extent accessible and disclose untested or restricted links. Follow the applicable format workflow for rendering/visual checks, including whether table bullets and links remain readable; this is a delivery check, not a new scientific review.
 
 ## 7. Cambridge-Leeds calibration set
 

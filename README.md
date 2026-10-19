@@ -18,11 +18,20 @@ claim, figure, and slide registers.
 ## Learning and continuity
 
 - Explain in clear Chinese by default, retaining necessary technical terms and reasoning.
+  Prefer short, meaningful bullets for parallel assessments, especially inside tables;
+  reserve paragraphs for connected reasoning rather than repeating long text blocks.
 - For textbook study, follow the original section, figures and examples. Retain every
   formula in the selected continuous range, explain its meaning, and derive steps when
   needed. Shorten a lesson by selecting fewer pages, not by skipping formulas.
 - For a new paper or dataset, provide one preliminary source-appraisal table covering
-  the original source, Genre, Authority, Objectivity, Timeliness, Evidence and Relevance.
+  the original source, Genre, Authority, Objective, Timeliness, Evidence and Relevance.
+  Objective states what the work does and why; objectivity checks remain under Evidence.
+  Display field labels in Chinese only by default: 原文来源、文献类型、学术背景与影响力、
+  研究目的与工作、时效性、证据与局限、与当前任务的相关性. Preserve original source titles;
+  an explicit language request or required submission template can override label language.
+  Explicit assignments using the original Leeds Objectivity field retain that distinction.
+  Include traceable venue/team information, relevant reproduction resources and practical
+  fit at a depth appropriate to the task. Team reading packages must be portable.
   Do not repeat the table for each concept or continuation.
 - In paper discussion, a textbook adviser can assess method suitability and possible
   improvements. Actor, adviser and critic are responsibilities, not three mandatory agents.

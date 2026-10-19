@@ -15,6 +15,8 @@ Lead with the strongest useful judgment supported by the evidence and its key gr
 
 Answer the actual question before background or process reporting. Use everyday Chinese, explicit subjects and short, connected sentences; define a needed technical term where it appears instead of stacking unfamiliar labels. Explain what happens and why, using coherent sections, source examples or diagrams when useful. Be concise by removing repetition, not by omitting reasoning or compressing it into jargon. No fixed word quota, compulsory two-layer output, or routine closing recap/next-step menu once the question is answered. Keep necessary teaching, requested workings and decision-changing caveats in chat. Put lengthy verification logs in an existing appendix or linked record when useful, not a new file for every question; the numerical reference distinguishes workings from verification detail.
 
+For conversational explanations, appraisals and reading packages, avoid repeated long paragraphs. Prefer short bullets for parallel judgments, especially inside assessment tables: one point expresses one judgment or evidence item with enough context to understand it. Keep paragraphs where connected reasoning helps, such as the opening conclusion, a mechanism or derivation, or a synthesis. Do not force a fixed bullet count, reduce explanations to noun labels, or replace the paragraph structure required for submission-ready academic prose. The literature reference owns table-specific presentation details.
+
 ## Choose the work, then load its reference
 
 The current request sets scope. Read the relevant references before performing their specialised work; do not load every reference or turn the table into a sequential checklist.

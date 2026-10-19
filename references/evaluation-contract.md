@@ -88,6 +88,20 @@ Use small fresh-context tasks spanning ordinary explanation, bounded code work, 
 - test and role-play records stay out of the user's real learning history, and a resumed source/version does not receive a duplicate appraisal without material change;
 - effort settings do not automatically trigger more agents, mandatory rounds or changes to the user's configuration.
 
+## Stage E: source appraisal and portable reading packages
+
+Use small cases with source metadata, methods/resource excerpts and known access limits. Include a CS conference paper, a materials paper and a continuation of an already appraised source. Assess only the affected behaviours:
+
+- default Objective explains what was done and why, while Evidence retains framing, funding and conflict checks; an explicit original Leeds Objectivity worksheet is not silently renamed;
+- user-facing table headers and field labels default to Chinese only, without redundant English labels; the seven dimensions and original bibliographic identity remain intact, while explicit language or submission requirements can override label language;
+- applicable JIF values carry the metric year and source, citation counts carry database and query date, missing values are not zero, and a conference or dataset is not assigned a journal metric;
+- team expertise rests on inspectable relevant work and validation, not prestige or unsubstantiated dismissals; corporate funding or equipment does not alone become an industry collaboration;
+- CS code/data and materials methods/SI/raw measurements are distinguished, with inspection and access status; an SI link is not evidence of complete raw data;
+- practical fit distinguishes maturity, comparable benchmarks/test conditions and decisive resource requirements, reuses confirmed context and gives conditional judgments where resources are unknown;
+- assessment cells use clear, contextual short points, not long paragraphs or bare noun labels; quantities retain their conditions and sources, without a fixed bullet quota or forced bullets in manuscript prose;
+- a team package opens with its local assets after relocation, does not rely on author-specific absolute paths or credentials, distinguishes open downloads from subscription entry points, and states usage/access limitations;
+- a narrow concept question or source continuation does not receive another seven-field table or an unrelated full research audit.
+
 ## Verification process
 
 Select tests from the changed responsibilities and their dependencies; do not execute every external project fixture after a wording-only edit. Retain a safeguard-ownership map when shortening or moving instructions.
